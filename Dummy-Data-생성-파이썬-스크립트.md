@@ -7,6 +7,11 @@ pip install faker
 ## 더미 데이터 생성 명령어
 ```python
 python <파일명>.py --customers <고객 생성수> --reservations-per-customer <고객당 평균 방문 수> --output <출력할 파일명>.sql
+# 파일명 파라미터 미입력시 기본값 'dummy_data.sql'로 설정됨.
+```
+예제
+```python
+python faker_dummy_data_generator.py --customers 12000 --reservations-per-customer 5 --output faker_dummy_data.sql
 ```
 
 ## 파이썬 스크립트
