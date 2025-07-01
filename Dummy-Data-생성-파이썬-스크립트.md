@@ -1,5 +1,15 @@
 > 담당자: 박양하
+## Installation
+필요 라이브러리 설치
+```python
+pip install faker
+```
+## 더미 데이터 생성 명령어
+```python
+python <파일명>.py --customers <고객 생성수> --reservations-per-customer <고객당 평균 방문 수> --output <출력할 파일명>.sql
+```
 
+## 파이썬 스크립트
 ```python
 import random
 import datetime
